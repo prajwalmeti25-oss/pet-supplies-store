@@ -16,7 +16,7 @@ function Footer() {
           <Link to="/about">About</Link>
           <Link to="/contact">Contact</Link>
         </div>
-        <p className="footer-note">Student project · Catalogue preview data</p>
+        <p className="footer-note">Student project · Paw &amp; Pantry</p>
       </div>
     </footer>
   );

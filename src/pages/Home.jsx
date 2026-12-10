@@ -51,7 +51,7 @@ function Home() {
             <h1>Good days start with happy, healthy pets.</h1>
             <p className="intro">
               Find simple, useful essentials for dogs, cats, birds and fish.
-              Browse the catalogue preview while we build the store.
+              Browse the live catalogue and find their next favourite.
             </p>
             <div className="hero-actions">
               <Link className="button-link" to="/products">
