@@ -60,7 +60,7 @@ The local website opens at the URL printed by Vite. Run the focused tests with
 4. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` using the project URL
    and the public anon/publishable key from Supabase. Restart Vite after editing
    environment variables.
-5. In Supabase Authentication settings, configure the site URL and allowed
+5. In Supabase Authentication settings Good, configure the site URL and allowed
    redirect URLs for local development and the deployed site. Email
    confirmation may be enabled; in that case, users confirm their email before
    signing in.
